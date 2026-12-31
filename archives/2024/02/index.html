@@ -44,355 +44,244 @@
 
 
 <body>
-<div class="progress-bar-container">
-    
-        <span class="scroll-progress-bar"></span>
-    
+$post-tools-offset = calc((100vw - var(--page-content-max-width) / 2) - 5rem)
 
-    
-</div>
+.page-container {
+  width 100%
+  height auto
+  background var(--background-color-1)
 
+  .page-main-content {
+    display flex
+    flex-direction column
+    justify-content space-between
+    min-height 100vh
+    padding-top var(--header-height)
 
+    &.is-home {
+      .transparent-1 {
+        background var(--header-transparent-background-1)
+        -webkit-backdrop-filter blur(var(--header-backdrop-filter-blur))
+        backdrop-filter blur(var(--header-backdrop-filter-blur))
+      }
 
-<main class="page-container border-box">
-    <!-- home first screen  -->
-    
-
-    <!-- page content -->
-    <div class="page-main-content border-box">
-        <div class="page-main-content-top">
-            
-<header class="header-wrapper">
-
-    <div class="border-box header-content">
-        <div class="left flex-start border-box">
-            
-                <a class="logo-image border-box" href="/">
-                    <img src="/images/logo.svg">
-                </a>
-            
-            <a class="site-name border-box" href="/">
-               Relish the Moment
-            </a>
-        </div>
-
-        <div class="right border-box">
-            <div class="pc border-box">
-                <ul class="menu-list border-box">
-                    
-                        
-                        <li class="menu-item flex-start border-box">
-                            <a class="menu-text-color border-box" href="/">
-                                
-                                HOME
-                                
-                            </a>
-                            
-                        </li>
-                    
-                        
-                        <li class="menu-item flex-start border-box active">
-                            <a class="menu-text-color border-box" href="/archives">
-                                
-                                ARCHIVES
-                                
-                            </a>
-                            
-                        </li>
-                    
-                        
-                        <li class="menu-item flex-start border-box">
-                            <a class="menu-text-color border-box" href="/tags">
-                                
-                                TAGS
-                                
-                            </a>
-                            
-                        </li>
-                    
-                        
-                        <li class="menu-item flex-start border-box">
-                            <a class="menu-text-color border-box" href="/categories">
-                                
-                                CATEGORIES
-                                
-                            </a>
-                            
-                        </li>
-                    
-                        
-                        <li class="menu-item flex-start border-box">
-                            <a class="menu-text-color border-box" href="/about">
-                                
-                                ABOUT
-                                
-                            </a>
-                            
-                        </li>
-                    
-                    
-                        <li class="menu-item search search-popup-trigger">
-                            <i class="menu-text-color fas search fa-search"></i>
-                        </li>
-                    
-                </ul>
-            </div>
-            <div class="mobile border-box flex-start">
-                
-                    <div class="icon-item search search-popup-trigger"><i class="fas fa-search"></i></div>
-                
-                <div class="icon-item menu-bar">
-                    <div class="menu-bar-middle"></div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <div class="header-drawer">
-        <ul class="drawer-menu-list border-box">
-            
-                
-                <li class="drawer-menu-item border-box not-sub-menu">
-                    <label class="drawer-menu-label border-box">
-                        <a class="drawer-menu-text-color left-side flex-start border-box" href="/">
-                            
-                            HOME
-                        </a>
-                        
-                    </label>
-                    
-                </li>
-            
-                
-                <li class="drawer-menu-item border-box not-sub-menu active">
-                    <label class="drawer-menu-label border-box">
-                        <a class="drawer-menu-text-color left-side flex-start border-box" href="/archives">
-                            
-                            ARCHIVES
-                        </a>
-                        
-                    </label>
-                    
-                </li>
-            
-                
-                <li class="drawer-menu-item border-box not-sub-menu">
-                    <label class="drawer-menu-label border-box">
-                        <a class="drawer-menu-text-color left-side flex-start border-box" href="/tags">
-                            
-                            TAGS
-                        </a>
-                        
-                    </label>
-                    
-                </li>
-            
-                
-                <li class="drawer-menu-item border-box not-sub-menu">
-                    <label class="drawer-menu-label border-box">
-                        <a class="drawer-menu-text-color left-side flex-start border-box" href="/categories">
-                            
-                            CATEGORIES
-                        </a>
-                        
-                    </label>
-                    
-                </li>
-            
-                
-                <li class="drawer-menu-item border-box not-sub-menu">
-                    <label class="drawer-menu-label border-box">
-                        <a class="drawer-menu-text-color left-side flex-start border-box" href="/about">
-                            
-                            ABOUT
-                        </a>
-                        
-                    </label>
-                    
-                </li>
-            
-        </ul>
-    </div>
-
-    <div class="window-mask"></div>
-
-</header>
+      .transparent-2 {
+        background var(--header-transparent-background-2)
+        -webkit-backdrop-filter blur(calc(var(--header-backdrop-filter-blur) * 1.25))
+        backdrop-filter blur(calc(var(--header-backdrop-filter-blur) * 1.25))
+      }
+    }
 
 
-        </div>
-
-        <div class="page-main-content-middle border-box">
-
-            <div class="main-content border-box">
-                
-
-                    <div class="fade-in-down-animation">
-    <div class="archives-container">
-        <div class="archives-timeline border-box">
-            
-<div class="archive-list-container border-box">
-    
-        <section class="archive-item border-box">
-            <div class="archive-item-header border-box">
-                <span class="archive-year">2024</span>
-            </div>
-            <ul class="archive-item-body border-box">
-                
-                    <li class="post-item border-box">
-                        <span class="starting-point border-box flex-center"></span>
-                        <span class="post-date border-box">02-20</span>
-                        <a class="post-title border-box text-ellipsis"
-                           href="/2024/02/20/2024-02-20-Docker-Tips/"
-                        >Docker Tips</a>
-                    </li>
-                
-            </ul>
-        </section>
-    
-</div>
-
-        </div>
-    </div>
-    
+    .header-shrink & {
+      padding-top var(--header-shrink-height)
 
 
+      +keep-tablet() {
+        padding-top calc(var(--header-shrink-height) * 0.9)
+      }
 
-</div>
-
-
-                
-            </div>
-        </div>
-
-        <div class="page-main-content-bottom border-box">
-            
-<footer class="footer border-box">
-    <div class="copyright-info info-item">
-    &copy;&nbsp;<span>2020</span>&nbsp;-&nbsp;2026
-    
-            &nbsp;<i class="fas fa-heart icon-animate"></i>&nbsp;&nbsp;<a href="/">TyeYeah</a>
-        
-    </div>
-
-    <div class="theme-info info-item">
-        Powered by&nbsp;<a target="_blank" href="https://hexo.io">Hexo</a>&nbsp;&&nbsp;Theme&nbsp;<a class="keep-version" target="_blank" href="https://github.com/XPoet/hexo-theme-keep">Keep</a>
-    </div>
-
-    
-
-    
-        <div class="count-info info-item">
-            
-                <span class="count-item border-box word">
-                    <span class="item-type border-box">Total words</span>
-                    <span class="item-value border-box word">137.1k</span>
-                </span>
-            
-
-            
-
-            
-        </div>
-    
-
-    
-</footer>
-
-        </div>
-    </div>
-
-    <!-- post tools -->
-    
-
-    <!-- side tools -->
-    <div class="side-tools">
-        <div class="side-tools-container border-box ">
-    <ul class="side-tools-list side-tools-show-handle border-box">
-        <li class="tools-item tool-font-adjust-plus flex-center">
-            <i class="fas fa-search-plus"></i>
-        </li>
-
-        <li class="tools-item tool-font-adjust-minus flex-center">
-            <i class="fas fa-search-minus"></i>
-        </li>
-
-        <!-- toggle mode -->
-        
-            <li class="tools-item tool-toggle-theme-mode flex-center">
-                <i class="fas fa-moon"></i>
-            </li>
-        
-
-        <!-- rss -->
-        
-
-        <!-- to bottom -->
-        <li class="tools-item tool-scroll-to-bottom flex-center">
-            <i class="fas fa-arrow-down"></i>
-        </li>
-    </ul>
-
-    <ul class="exposed-tools-list border-box">
-        
-
-        
-
-        <li class="tools-item tool-toggle-show flex-center">
-            <i class="fas fa-cog fa-spin"></i>
-        </li>
-
-        <li class="tools-item tool-scroll-to-top flex-center show-arrow">
-            <i class="arrow fas fa-arrow-up"></i>
-            <span class="percent"></span>
-        </li>
-    </ul>
-</div>
-
-    </div>
-
-    <!-- image mask -->
-    <div class="zoom-in-image-mask">
-    <img class="zoom-in-image">
-</div>
+      +keep-mobile() {
+        padding-top calc(var(--header-shrink-height) * 0.8)
+      }
+    }
 
 
-    <!-- local search -->
-    
-        <div class="search-pop-overlay">
-    <div class="popup search-popup">
-        <div class="search-header">
-          <span class="search-input-field-pre">
-            <i class="fas fa-keyboard"></i>
-          </span>
-            <div class="search-input-container">
-                <input autocomplete="off"
-                       autocorrect="off"
-                       autocapitalize="off"
-                       placeholder="Search..."
-                       spellcheck="false"
-                       type="search"
-                       class="search-input"
-                >
-            </div>
-            <span class="close-popup-btn">
-                <i class="fas fa-times"></i>
-            </span>
-        </div>
-        <div id="search-result">
-            <div id="no-result">
-                <i class="fas fa-spinner fa-pulse fa-5x fa-fw"></i>
-            </div>
-        </div>
-    </div>
-</div>
-
-    
-
-    <!-- tablet toc -->
-    
-</main>
+    +keep-tablet() {
+      padding-top calc(var(--header-height) * 0.9)
+    }
 
 
+    +keep-mobile() {
+      padding-top calc(var(--header-height) * 0.8)
+    }
+
+
+    .page-main-content-top {
+      position fixed
+      top 0
+      right 0
+      z-index $z-index-5
+      box-sizing border-box
+      width 100%
+      height var(--header-height)
+      transition-t("transform, height", "0, 0", "0.3, 0.2", "ease-out, ease")
+
+      +keep-tablet() {
+        height calc(var(--header-height) * 0.9)
+      }
+
+
+      +keep-mobile() {
+        height calc(var(--header-height) * 0.8)
+      }
+
+      &.hide {
+        transform translateY(-105%)
+      }
+
+
+      .header-shrink & {
+        height var(--header-shrink-height)
+
+        +keep-tablet() {
+          height calc(var(--header-shrink-height) * 0.9)
+        }
+
+        +keep-mobile() {
+          height calc(var(--header-shrink-height) * 0.8)
+        }
+      }
+
+
+      &.reset-color {
+        .header-content {
+          .site-name {
+            color var(--text-color-1) !important
+          }
+
+          .menu-item {
+            a {
+              color var(--text-color-3) !important
+
+              &:hover {
+                color var(--primary-color) !important
+              }
+            }
+
+
+            i.search {
+              color var(--text-color-3) !important
+            }
+          }
+        }
+      }
+    }
+
+
+    .page-main-content-middle {
+      z-index $z-index-2
+      display flex
+      justify-content center
+      width 100%
+      padding var(--component-gap) 0
+
+      +keep-tablet() {
+        padding calc(var(--component-gap) * 0.8) 0
+      }
+
+      +keep-mobile() {
+        padding calc(var(--component-gap) * 0.6) 0
+      }
+
+      .main-content {
+        width var(--page-content-width)
+        max-width var(--page-content-max-width)
+        height 100%
+        transition-t("max-width, width", "0, 0", "0.1, 0.1", "ease, ease")
+
+        .has-toc & {
+          max-width var(--page-content-max-width-2)
+        }
+
+
+        +keep-tablet() {
+          width var(--page-content-width-tablet)
+        }
+
+
+        +keep-mobile() {
+          width var(--page-content-width-mobile)
+        }
+      }
+    }
+
+
+    .page-main-content-bottom {
+      width 100%
+    }
+  }
+
+
+  .post-tools {
+    position fixed
+    top calc(var(--header-height) + var(--component-gap))
+    z-index $z-index-3
+    box-sizing border-box
+    opacity 0
+    transition-t("top, transform, opacity, left", "0, 0, 0.2, 0", "0.2, 0.2, 0.2, 0.2", "ease, ease, ease, ease")
+
+    &.right-toc {
+      left $post-tools-offset
+    }
+
+    &.left-toc {
+      right $post-tools-offset
+    }
+
+    .header-shrink & {
+      top calc(var(--header-shrink-height) + var(--component-gap))
+    }
+
+
+    +keep-tablet() {
+      display none !important
+    }
+  }
+
+
+  .side-tools {
+    position fixed
+    right 0
+    bottom 1.6rem
+    z-index $z-index-3
+    box-sizing border-box
+    padding-right 1rem
+
+    +keep-tablet() {
+      padding-right 0
+    }
+
+    &:hover {
+      .side-tools-container {
+        transform translateX(0)
+        opacity 1
+      }
+    }
+  }
+
+
+  .tablet-post-toc-mask {
+    position fixed
+    top 0
+    right 0
+    z-index $z-index-10
+    box-sizing border-box
+    width 100%
+    height 100%
+    background rgba(0, 0, 0, 0)
+    visibility hidden
+    transition-t("visibility", "0", "0.2", "ease")
+
+
+    .tablet-post-toc {
+      position absolute
+      top 0
+      left 0
+      box-sizing border-box
+      width 22rem
+      height 100%
+      padding 1.2rem 1rem
+      background var(--background-color-1)
+      transform translateX(-100%)
+      transition-t("transform", "0", "0.4", "ease")
+
+      +keep-mobile() {
+        width 70%
+      }
+    }
+  }
+}
 
 
 

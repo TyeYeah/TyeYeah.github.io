@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <meta name="keywords" content="Computer, Network, Security">
+    <meta name="description" content="a blog on Hexo">
+    <meta name="author" content="TyeYeah">
+    
+    <title>
+        
+            Archive: 2026/12 |
+        
+        Relish the Moment
+    </title>
+    
+<link rel="stylesheet" href="/css/style.css">
+
+    
+        <link rel="shortcut icon" href="/img/wang.svg">
+    
+    
+<link rel="stylesheet" href="/font/css/fontawesome.min.css">
+
+    
+<link rel="stylesheet" href="/font/css/regular.min.css">
+
+    
+<link rel="stylesheet" href="/font/css/solid.min.css">
+
+    
+<link rel="stylesheet" href="/font/css/brands.min.css">
+
+    
+    <script class="keep-theme-configurations">
+    const KEEP = window.KEEP || {}
+    KEEP.hexo_config = {"hostname":"example.com","root":"/","language":"en","path":"search.json"}
+    KEEP.theme_config = {"base_info":{"primary_color":"#0066cc","title":"Relish the Moment","author":"TyeYeah","avatar":"/img/aliwangwang.svg","logo":"/images/logo.svg","favicon":"/img/wang.svg"},"menu":{"home":"/","archives":"/archives","tags":"/tags","categories":"/categories","about":"/about"},"first_screen":{"enable":true,"background_img":"/images/bg2.svg","background_img_dark":"/images/bg.svg","description":"Keep writing and Keep loving.","hitokoto":true},"social_contact":{"enable":true,"links":{"github":"https://github.com/tyeyeah","weixin":null,"qq":null,"weibo":null,"zhihu":null,"twitter":null,"x":null,"facebook":null,"email":null}},"scroll":{"progress_bar":true,"percent":true,"hide_header":false},"home":{"announcement":null,"category":true,"tag":true,"post_datetime":"updated"},"post":{"author_badge":{"enable":true,"level_badge":true,"custom_badge":["One","Two","Three"]},"word_count":{"wordcount":true,"min2read":true},"datetime_format":"YYYY-MM-DD HH:mm:ss","copyright_info":false,"share":false,"reward":{"enable":false,"img_link":null,"text":null,"icon":null}},"code_block":{"tools":{"enable":true,"style":"default"},"highlight_theme":"default"},"toc":{"enable":true,"number":true,"expand_all":true,"init_open":true,"layout":"right"},"website_count":{"busuanzi_count":{"enable":false,"site_uv":false,"site_pv":false,"page_pv":false}},"local_search":{"enable":true,"preload":true},"comment":{"enable":false,"use":"valine","valine":{"appid":null,"appkey":null,"server_urls":null,"placeholder":null},"gitalk":{"github_id":null,"github_admins":null,"repository":null,"client_id":null,"client_secret":null,"proxy":null},"twikoo":{"env_id":null,"region":null,"version":"1.6.39"},"waline":{"server_url":null,"reaction":false,"version":"3.3.2"},"giscus":{"repo":null,"repo_id":null,"category":"Announcements","category_id":null,"reactions_enabled":false},"artalk":{"server":null},"disqus":{"shortname":null}},"rss":{"enable":false},"lazyload":{"enable":false},"cdn":{"enable":false,"provider":"cdnjs"},"pjax":{"enable":false},"footer":{"since":2020,"word_count":true,"site_deploy":{"enable":false,"provider":"github","url":null},"record":{"enable":false,"list":[{"code":null,"link":null}]}},"inject":{"enable":false,"css":[null],"js":[null]},"root":"","source_data":{},"version":"4.2.5"}
+    KEEP.language_ago = {"second":"%s seconds ago","minute":"%s minutes ago","hour":"%s hours ago","day":"%s days ago","week":"%s weeks ago","month":"%s months ago","year":"%s years ago"}
+    KEEP.language_code_block = {"copy":"Copy code","copied":"Copied","fold":"Fold code block","folded":"Folded"}
+    KEEP.language_copy_copyright = {"copy":"Copy copyright info","copied":"Copied","title":"Original post title","author":"Original post author","link":"Original post link"}
+  </script>
+<meta name="generator" content="Hexo 8.1.1"></head>
+
+
+<body>
+$post-tools-offset = calc((100vw - var(--page-content-max-width) / 2) - 5rem)
+
+.page-container {
+  width 100%
+  height auto
+  background var(--background-color-1)
+
+  .page-main-content {
+    display flex
+    flex-direction column
+    justify-content space-between
+    min-height 100vh
+    padding-top var(--header-height)
+
+    &.is-home {
+      .transparent-1 {
+        background var(--header-transparent-background-1)
+        -webkit-backdrop-filter blur(var(--header-backdrop-filter-blur))
+        backdrop-filter blur(var(--header-backdrop-filter-blur))
+      }
+
+      .transparent-2 {
+        background var(--header-transparent-background-2)
+        -webkit-backdrop-filter blur(calc(var(--header-backdrop-filter-blur) * 1.25))
+        backdrop-filter blur(calc(var(--header-backdrop-filter-blur) * 1.25))
+      }
+    }
+
+
+    .header-shrink & {
+      padding-top var(--header-shrink-height)
+
+
+      +keep-tablet() {
+        padding-top calc(var(--header-shrink-height) * 0.9)
+      }
+
+      +keep-mobile() {
+        padding-top calc(var(--header-shrink-height) * 0.8)
+      }
+    }
+
+
+    +keep-tablet() {
+      padding-top calc(var(--header-height) * 0.9)
+    }
+
+
+    +keep-mobile() {
+      padding-top calc(var(--header-height) * 0.8)
+    }
+
+
+    .page-main-content-top {
+      position fixed
+      top 0
+      right 0
+      z-index $z-index-5
+      box-sizing border-box
+      width 100%
+      height var(--header-height)
+      transition-t("transform, height", "0, 0", "0.3, 0.2", "ease-out, ease")
+
+      +keep-tablet() {
+        height calc(var(--header-height) * 0.9)
+      }
+
+
+      +keep-mobile() {
+        height calc(var(--header-height) * 0.8)
+      }
+
+      &.hide {
+        transform translateY(-105%)
+      }
+
+
+      .header-shrink & {
+        height var(--header-shrink-height)
+
+        +keep-tablet() {
+          height calc(var(--header-shrink-height) * 0.9)
+        }
+
+        +keep-mobile() {
+          height calc(var(--header-shrink-height) * 0.8)
+        }
+      }
+
+
+      &.reset-color {
+        .header-content {
+          .site-name {
+            color var(--text-color-1) !important
+          }
+
+          .menu-item {
+            a {
+              color var(--text-color-3) !important
+
+              &:hover {
+                color var(--primary-color) !important
+              }
+            }
+
+
+            i.search {
+              color var(--text-color-3) !important
+            }
+          }
+        }
+      }
+    }
+
+
+    .page-main-content-middle {
+      z-index $z-index-2
+      display flex
+      justify-content center
+      width 100%
+      padding var(--component-gap) 0
+
+      +keep-tablet() {
+        padding calc(var(--component-gap) * 0.8) 0
+      }
+
+      +keep-mobile() {
+        padding calc(var(--component-gap) * 0.6) 0
+      }
+
+      .main-content {
+        width var(--page-content-width)
+        max-width var(--page-content-max-width)
+        height 100%
+        transition-t("max-width, width", "0, 0", "0.1, 0.1", "ease, ease")
+
+        .has-toc & {
+          max-width var(--page-content-max-width-2)
+        }
+
+
+        +keep-tablet() {
+          width var(--page-content-width-tablet)
+        }
+
+
+        +keep-mobile() {
+          width var(--page-content-width-mobile)
+        }
+      }
+    }
+
+
+    .page-main-content-bottom {
+      width 100%
+    }
+  }
+
+
+  .post-tools {
+    position fixed
+    top calc(var(--header-height) + var(--component-gap))
+    z-index $z-index-3
+    box-sizing border-box
+    opacity 0
+    transition-t("top, transform, opacity, left", "0, 0, 0.2, 0", "0.2, 0.2, 0.2, 0.2", "ease, ease, ease, ease")
+
+    &.right-toc {
+      left $post-tools-offset
+    }
+
+    &.left-toc {
+      right $post-tools-offset
+    }
+
+    .header-shrink & {
+      top calc(var(--header-shrink-height) + var(--component-gap))
+    }
+
+
+    +keep-tablet() {
+      display none !important
+    }
+  }
+
+
+  .side-tools {
+    position fixed
+    right 0
+    bottom 1.6rem
+    z-index $z-index-3
+    box-sizing border-box
+    padding-right 1rem
+
+    +keep-tablet() {
+      padding-right 0
+    }
+
+    &:hover {
+      .side-tools-container {
+        transform translateX(0)
+        opacity 1
+      }
+    }
+  }
+
+
+  .tablet-post-toc-mask {
+    position fixed
+    top 0
+    right 0
+    z-index $z-index-10
+    box-sizing border-box
+    width 100%
+    height 100%
+    background rgba(0, 0, 0, 0)
+    visibility hidden
+    transition-t("visibility", "0", "0.2", "ease")
+
+
+    .tablet-post-toc {
+      position absolute
+      top 0
+      left 0
+      box-sizing border-box
+      width 22rem
+      height 100%
+      padding 1.2rem 1rem
+      background var(--background-color-1)
+      transform translateX(-100%)
+      transition-t("transform", "0", "0.4", "ease")
+
+      +keep-mobile() {
+        width 70%
+      }
+    }
+  }
+}
+
+
+
+
+<!-- common js -->
+
+<script src="/js/utils.js"></script>
+
+<script src="/js/header-shrink.js"></script>
+
+<script src="/js/back2top.js"></script>
+
+<script src="/js/toggle-theme.js"></script>
+
+<script src="/js/code-block.js"></script>
+
+<script src="/js/main.js"></script>
+
+<script src="/js/libs/anime.min.js"></script>
+
+
+<!-- local search -->
+
+    
+<script src="/js/local-search.js"></script>
+
+
+
+<!-- lazyload -->
+
+
+<div class="">
+    <!-- home page -->
+    
+
+    <!-- post page -->
+    
+
+    <!-- categories page -->
+    
+
+    <!-- links page -->
+    
+
+    <!-- photos page -->
+    
+
+    <!-- tools page -->
+    
+</div>
+
+<!-- mermaid -->
+
+
+<!-- pjax -->
+
+
+
+</body>
+</html>
